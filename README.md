@@ -1,8 +1,3 @@
-Berikut adalah versi final dan bersih dari kedua file dokumentasi tersebut. Kamu bisa langsung _copy-paste_ masing-masing ke file `README.md` dan `AI_USAGE.md` di root folder `minishop/`.
-
----
-
-### 1. File `README.md`
 
 ````markdown
 # MiniShop — Product Catalog, Cart & Admin Monorepo
