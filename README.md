@@ -289,5 +289,3 @@ Response (`201 Created`):
 2. **Belum Terintegrasi Payment Gateway**: Status order langsung ditandai `completed` saat checkout berhasil tanpa pembayaran pihak ketiga.
 3. **Gambar Berbasis Path/URL**: Produk memakai aset statis di `frontend/public/images/` atau URL eksternal (`image_url`), belum mendukung upload file multipart ke storage backend.
 ```
-
-
