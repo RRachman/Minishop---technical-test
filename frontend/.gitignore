@@ -1,0 +1,39 @@
+# Dependencies
+/vendor/
+/backend/vendor/
+/node_modules/
+/frontend/node_modules/
+
+# Frontend build & cache
+/frontend/dist/
+/frontend/dist-ssr/
+*.local
+.vite/
+
+# Environment variables (JANGAN masukkan .env asli ke Git, sisakan .env.example)
+.env
+.env.*
+!.env.example
+!/backend/.env.example
+!/frontend/.env.example
+
+# SQLite database lokal (JANGAN masukkan database.sqlite ke Git)
+*.sqlite
+*.sqlite3
+*.db
+/backend/database/*.sqlite
+!/backend/database/.gitignore
+
+# Laravel logs, cache & storage
+/backend/storage/*.key
+/backend/storage/logs/*.log
+/backend/bootstrap/cache/*.php
+!/backend/bootstrap/cache/.gitignore
+.phpunit.result.cache
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
