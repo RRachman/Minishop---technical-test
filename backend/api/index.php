@@ -50,4 +50,8 @@ require __DIR__.'/../vendor/autoload.php';
 $app = require_once __DIR__.'/../bootstrap/app.php';
 $app->useStoragePath($tmpStorage);
 
+// Prevent Symfony from treating /api/index.php's directory (/api) as the app base URL
+$_SERVER['SCRIPT_NAME'] = '/index.php';
+$_SERVER['PHP_SELF'] = '/index.php';
+
 $app->handleRequest(Request::capture());
