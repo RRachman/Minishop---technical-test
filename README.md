@@ -290,4 +290,4 @@ Response (`201 Created`):
 3. **Gambar Berbasis Path/URL**: Produk memakai aset statis di `frontend/public/images/` atau URL eksternal (`image_url`), belum mendukung upload file multipart ke storage backend.
 ```
 
-</ElicitationsGroup>
+
