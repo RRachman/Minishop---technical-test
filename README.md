@@ -1,5 +1,4 @@
 
-```markdown
 # MiniShop — Product Catalog, Cart & Admin Monorepo
 
 MiniShop adalah aplikasi web *e-commerce* mini (**Product Catalog, Cart, Atomic Checkout, Order Confirmation, dan Admin Panel**) dengan arsitektur monorepo terpisah antara **Laravel REST API** (`backend/`) dan **React + TypeScript + Vite** (`frontend/`).
